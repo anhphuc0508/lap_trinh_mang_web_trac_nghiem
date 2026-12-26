@@ -13,6 +13,7 @@
 
   const QUESTIONS = BANK.questions;
   const TOPICS = BANK.topics;
+  const EXPLANATIONS = window.QUESTION_EXPLANATIONS || {};
   const TOPIC_BY_ID = new Map(TOPICS.map((t) => [t.id, t]));
 
   // Precompute normalized search strings for fast Vietnamese diacritic-insensitive matching
@@ -503,6 +504,16 @@
       `;
     }
 
+    const explanation = locked ? EXPLANATIONS[String(q.id)] : "";
+    const explanationHtml = explanation
+      ? `
+        <div class="q-explanation">
+          <div class="q-explanation-title">💡 Giải thích</div>
+          <div class="q-explanation-body">${escapeHtml(explanation)}</div>
+        </div>
+      `
+      : "";
+
     container.innerHTML = `
       <article class="card q-card">
         <div class="q-meta">
@@ -524,6 +535,7 @@
         </div>
 
         ${feedbackHtml}
+        ${explanationHtml}
 
         <div class="q-footer">
           <div class="q-footer-left">

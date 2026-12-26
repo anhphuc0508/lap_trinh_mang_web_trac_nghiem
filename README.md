@@ -17,6 +17,7 @@ Chỉ cần mở trực tiếp file [`index.html`](index.html) bằng trình duy
   - **`↺ Làm lại tất cả`**: Trên thanh tiêu đề để xóa toàn bộ lịch sử 537 câu và bắt đầu lại từ đầu.
   - **Banner hoàn thành**: Khi trả lời hết phần đang học hoặc tới câu cuối, hiện điểm quy đổi hệ 10 kèm nút **Ôn lại câu sai** và **Thi lại phần này**.
 - **Hỗ trợ câu nhiều đáp án**: Chấm chính xác theo bộ đáp án đầy đủ, báo rõ `Đáp án đúng bị thiếu`, giữ cố định thứ tự khi tick chọn từng đáp án dù bật `Xáo trộn đáp án`.
+- **Giải thích đáp án chi tiết (`data/explanations.js`)**: Ngay sau khi chọn đáp án hoặc bấm `Xem đáp án`, hiển thị phần giải thích tiếng Việt ngắn gọn, không phụ thuộc thứ tự A/B/C/D (an toàn khi bật xáo trộn đáp án).
 - **Light / Dark mode** & responsive cho điện thoại.
 
 ## Phím tắt

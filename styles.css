@@ -857,6 +857,29 @@ textarea {
   color: var(--primary);
 }
 
+.q-explanation {
+  margin-top: 12px;
+  padding: 13px 15px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  border-left: 3.5px solid var(--primary);
+  background: var(--surface-2);
+}
+
+.q-explanation-title {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 6px;
+}
+
+.q-explanation-body {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--text);
+  white-space: pre-wrap;
+}
+
 .q-footer {
   margin-top: 18px;
   padding-top: 16px;
